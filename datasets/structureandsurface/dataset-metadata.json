@@ -1,0 +1,18 @@
+{
+  "title": "Structure & Surface Building Materials Specs",
+  "id": "usoftglobal/structureandsurface-specs-guides",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0"
+    }
+  ],
+  "subtitle": "178 Building Materials & Architectural Systems product specs, USD price bands &…",
+  "description": "Structured open dataset of 178 verified building materials & architectural systems product entities (with real observed USD market price bands and technical specs) and 250 structured buying guides with buyer FAQs across 14 categories. Curated from Structure & Surface (https://structureandsurface.com/en) and live buying guides (https://structureandsurface.com/en/guides). Licensed under CC-BY-4.0.",
+  "keywords": [
+    "ecommerce",
+    "product-specs",
+    "buying-guides",
+    "building-materials-architectural-systems",
+    "structureandsurface"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "title": "Worksite Scout Heavy Equipment Specs",
+  "id": "usoftglobal/worksitescout-specs-guides",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0"
+    }
+  ],
+  "subtitle": "110 Heavy Equipment & Material Handling product specs, USD price bands & 250 bu…",
+  "description": "Structured open dataset of 110 verified heavy equipment & material handling product entities (with real observed USD market price bands and technical specs) and 250 structured buying guides with buyer FAQs across 12 categories. Curated from Worksite Scout (https://worksitescout.com/en) and live buying guides (https://worksitescout.com/en/guides). Licensed under CC-BY-4.0.",
+  "keywords": [
+    "ecommerce",
+    "product-specs",
+    "buying-guides",
+    "heavy-equipment-material-handling",
+    "worksitescout"
+  ]
+}

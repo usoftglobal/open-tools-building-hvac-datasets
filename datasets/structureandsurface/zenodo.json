@@ -1,0 +1,37 @@
+{
+  "metadata": {
+    "title": "Structure & Surface: Building Materials & Architectural Systems Product Specifications, Price Bands & Buying Guides Dataset (2026.12)",
+    "upload_type": "dataset",
+    "description": "<p>Structured open dataset for <strong>Building Materials & Architectural Systems</strong> curated from <a href=\"https://structureandsurface.com/en\">Structure & Surface (structureandsurface.com)</a>. Contains 178 verified product entities with observed USD market price ranges and technical specifications (<code>products.csv</code>), plus 250 structured buying guides with FAQs and selection criteria (<code>buying_guides.json</code>) spanning 14 categories (of 2,594 live guides in source as of 2026-12-18).</p>",
+    "creators": [
+      {
+        "name": "Skillflare Data Research",
+        "affiliation": "Skillflare Open Data Initiative"
+      }
+    ],
+    "keywords": [
+      "Building Materials & Architectural Systems",
+      "product specifications",
+      "buying guides",
+      "price benchmarks",
+      "open dataset",
+      "structureandsurface.com"
+    ],
+    "license": "cc-by-4.0",
+    "access_right": "open",
+    "language": "eng",
+    "version": "2026.12",
+    "related_identifiers": [
+      {
+        "identifier": "https://structureandsurface.com/en",
+        "relation": "isDerivedFrom",
+        "resource_type": "other"
+      },
+      {
+        "identifier": "https://github.com/usoftglobal/open-tools-building-hvac-datasets/tree/main/datasets/structureandsurface",
+        "relation": "isSupplementTo",
+        "resource_type": "dataset"
+      }
+    ]
+  }
+}

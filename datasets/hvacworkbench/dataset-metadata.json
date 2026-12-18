@@ -1,0 +1,18 @@
+{
+  "title": "HVAC Workbench HVAC & Refrigeration Specs",
+  "id": "usoftglobal/hvacworkbench-specs-guides",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0"
+    }
+  ],
+  "subtitle": "691 HVAC & Refrigeration product specs, USD price bands & 250 buying guides.",
+  "description": "Structured open dataset of 691 verified hvac & refrigeration product entities (with real observed USD market price bands and technical specs) and 250 structured buying guides with buyer FAQs across 13 categories. Curated from HVAC Workbench (https://hvacworkbench.com/en) and live buying guides (https://hvacworkbench.com/en/guides). Licensed under CC-BY-4.0.",
+  "keywords": [
+    "ecommerce",
+    "product-specs",
+    "buying-guides",
+    "hvac-refrigeration",
+    "hvacworkbench"
+  ]
+}

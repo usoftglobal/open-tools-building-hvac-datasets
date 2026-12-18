@@ -1,0 +1,37 @@
+{
+  "metadata": {
+    "title": "DIY Tool Picks: Tools & Home Improvement Product Specifications, Price Bands & Buying Guides Dataset (2026.12)",
+    "upload_type": "dataset",
+    "description": "<p>Structured open dataset for <strong>Tools & Home Improvement</strong> curated from <a href=\"https://diytoolpicks.com/en\">DIY Tool Picks (diytoolpicks.com)</a>. Contains 677 verified product entities with observed USD market price ranges and technical specifications (<code>products.csv</code>), plus 250 structured buying guides with FAQs and selection criteria (<code>buying_guides.json</code>) spanning 17 categories (of 2,405 live guides in source as of 2026-12-18).</p>",
+    "creators": [
+      {
+        "name": "Skillflare Data Research",
+        "affiliation": "Skillflare Open Data Initiative"
+      }
+    ],
+    "keywords": [
+      "Tools & Home Improvement",
+      "product specifications",
+      "buying guides",
+      "price benchmarks",
+      "open dataset",
+      "diytoolpicks.com"
+    ],
+    "license": "cc-by-4.0",
+    "access_right": "open",
+    "language": "eng",
+    "version": "2026.12",
+    "related_identifiers": [
+      {
+        "identifier": "https://diytoolpicks.com/en",
+        "relation": "isDerivedFrom",
+        "resource_type": "other"
+      },
+      {
+        "identifier": "https://github.com/usoftglobal/open-tools-building-hvac-datasets/tree/main/datasets/diytoolpicks",
+        "relation": "isSupplementTo",
+        "resource_type": "dataset"
+      }
+    ]
+  }
+}
